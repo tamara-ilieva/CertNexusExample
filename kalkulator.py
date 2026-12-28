@@ -5,6 +5,7 @@
 # Tamara - stepenuvanje
 
 
+
 # Making a dividing function
 
 def divide(a,b):
@@ -42,3 +43,12 @@ def difference(a, b):
     :return: difference
     """
     return a - b
+  
+def zbir(a,b):
+    """
+    Function for adding two numbers
+    :param a:
+    :param b:
+    :return: add of two numbers
+    """
+    return a+b
