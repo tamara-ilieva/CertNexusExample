@@ -4,6 +4,16 @@
 # Filip - kolichnik
 # Tamara - stepenuvanje
 
+
+# Making a dividing function
+
+def divide(a,b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a/b
+
+print(divide(10, 2))
+
 def power(a, b):
     """
         Function for calculating the value of a^b
