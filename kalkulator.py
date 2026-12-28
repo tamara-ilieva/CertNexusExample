@@ -34,6 +34,16 @@ rezultat = proizvod(a,b)
 
 print(rezultat)
 
+def proizvod(a, b):
+    """
+    Function to find the product of two numbers.
+
+    :param a: first number
+    :param b: second number
+    :return: product of a and b
+    """
+    return a * b
+
 
 def difference(a, b):
     """
